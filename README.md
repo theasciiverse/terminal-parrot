@@ -1,12 +1,8 @@
-> **Play it with Asciiverse.** With [av](https://asciiverse.sh), the Asciiverse
-> client:
->
-> ```
-> av install terminal-parrot
-> av play terminal-parrot
-> ```
->
-> The original README follows.
+<p align="center"><a href="https://asciiverse.sh"><img src="https://asciiverse.sh/img/logo.png" alt="Asciiverse: where text comes alive" width="396"></a></p>
+
+> Part of [Asciiverse](https://asciiverse.sh), a free collection of over 400 terminal games and programs, old and new, installed and launched by one small client, [av](https://asciiverse.sh/get-av.html). To run this one: `av install terminal-parrot`
+
+The original README follows.
 
 [![terminal-parrot](https://snapcraft.io/terminal-parrot/badge.svg)](https://snapcraft.io/terminal-parrot) [![🧪 Snap Builds](https://github.com/kz6fittycent/terminal-parrot/actions/workflows/test-snap-can-build.yml/badge.svg)](https://github.com/kz6fittycent/terminal-parrot/actions/workflows/test-snap-can-build.yml)
 
